@@ -406,7 +406,7 @@ section { padding: 65px 50px; }
   border-radius: var(--radius-circle);
   box-shadow: 0 0 0 4px var(--color-primary-alpha-2);
 }
-.timeline-content p { font-size: var(--font-size-base); line-height: var(--line-height-base); color: var(--color-text); }
+.timeline-content p { font-size: var(--font-size-base); line-height: var(--line-height-base); color: var(--color-text); white-space: pre-line; }
 
 /* Company Info */
 .info-grid {
