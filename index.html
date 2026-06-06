@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Sky - 品質マネジメント</title>
+  <meta name="description" content="ホテル客室の清掃または専門の清掃スタッフ" />
+  <link rel="stylesheet" href="styles/tokens.css?v=20260605a" />
+  <link rel="stylesheet" href="styles/base.css?v=20260605a" />
+  <link rel="stylesheet" href="styles/layout.css?v=20260605a" />
+  <link rel="stylesheet" href="styles/pages.css?v=20260605a" />
+</head>
+<body data-page="home">
+  <!-- Header（JS が挿入） -->
+  <div id="layout-header"></div>
+
+  <main>
+    <div class="home-page">
+      <!-- Hero -->
+      <section id="home" class="hero">
+        <div class="hero-bg active" id="heroBg1"></div>
+        <div class="hero-bg inactive" id="heroBg2"></div>
+        <div class="hero-content">
+          <h1 id="heroTitle"></h1>
+          <p id="heroSubtitle"></p>
+          <p class="hero-subtitle1" id="heroSubtitle1"></p>
+          <button class="cta-button" data-i18n="home.cta" onclick="location.href=(window.SITE_BASE||'')+'/contact'"></button>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about">
+        <h2 class="section-title" data-i18n="home.aboutTitle"></h2>
+        <div class="about-content">
+          <p data-i18n="home.aboutP1"></p>
+          <p data-i18n="home.aboutP2"></p>
+          <p data-i18n="home.aboutP3"></p>
+          <p data-i18n="home.aboutP4"></p>
+          <p data-i18n="home.aboutP5"></p>
+        </div>
+        <div class="team-illustration">
+          <svg viewBox="0 140 400 80" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="150" r="40" fill="#667eea" opacity="0.3" />
+            <circle cx="200" cy="150" r="40" fill="#764ba2" opacity="0.3" />
+            <circle cx="300" cy="150" r="40" fill="#667eea" opacity="0.3" />
+            <rect x="80"  y="200" width="40" height="60" fill="#667eea" rx="5" />
+            <rect x="180" y="200" width="40" height="60" fill="#764ba2" rx="5" />
+            <rect x="280" y="200" width="40" height="60" fill="#667eea" rx="5" />
+            <circle cx="100" cy="140" r="25" fill="#667eea" />
+            <circle cx="200" cy="140" r="25" fill="#764ba2" />
+            <circle cx="300" cy="140" r="25" fill="#667eea" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- Core Member -->
+      <section class="core-member">
+        <h2 class="section-title" data-i18n="home.memberTitle"></h2>
+        <div class="members-grid">
+          <div class="member-card">
+            <div class="member-image" style="background-image: url('images/members/member1.jpg')"></div>
+            <p data-i18n="coreMember.members.0.position"></p>
+            <h3 class="member-name" data-i18n="coreMember.members.0.name"></h3>
+          </div>
+          <div class="member-card">
+            <div class="member-image" style="background-image: url('images/members/member2.jpg')"></div>
+            <p data-i18n="coreMember.members.1.position"></p>
+            <h3 class="member-name" data-i18n="coreMember.members.1.name"></h3>
+          </div>
+        </div>
+      </section>
+
+      <!-- Service -->
+      <section id="service">
+        <h2 class="section-title" data-i18n="home.serviceTitle"></h2>
+        <div class="service-grid">
+          <div class="service-content">
+            <h3 data-i18n="home.service1Title"></h3>
+            <p data-i18n="home.service1Text"></p>
+            <button class="service-button" onclick="location.href=(window.SITE_BASE||'')+'/services/cleanService'">
+              <span data-i18n="home.serviceBtn"></span>
+              <span>→</span>
+            </button>
+          </div>
+          <div class="service-image">
+            <img src="images/services/bg1.jpg" alt="Service Image" />
+          </div>
+        </div>
+
+        <div class="service-grid" style="margin-top: 80px">
+          <div class="service-image">
+            <img src="images/services/bg2.jpg" alt="Service Image" />
+          </div>
+          <div class="service-content">
+            <h3 data-i18n="home.service2Title"></h3>
+            <p data-i18n="home.service2Text"></p>
+            <button class="service-button" onclick="location.href=(window.SITE_BASE||'')+'/services/workerSupport'">
+              <span data-i18n="home.serviceBtn"></span>
+              <span>→</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer（JS が挿入） -->
+  <div id="layout-footer"></div>
+
+  <!-- Scripts: site-data → i18n → layout → home-hero → app の順 -->
+  <!-- ?v=... は cache busting。CSS/JS を変更したら値を更新する。 -->
+  <script src="js/site-data.js?v=20260605a"></script>
+  <script src="js/i18n.js?v=20260605a"></script>
+  <script src="js/layout.js?v=20260605a"></script>
+  <script src="js/home-hero.js?v=20260605a"></script>
+  <script>
+    // ホーム専用フックを登録 → app.js が i18n.init() 後に呼ぶ
+    window.RS_PAGE_INIT = function () { window.HomeHero.init(); };
+  </script>
+  <script src="js/app.js?v=20260605a"></script>
+</body>
+</html>

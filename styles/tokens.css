@@ -1,0 +1,136 @@
+/* =========================================================================
+   Royal Sky デザイントークン
+   本番サイトの色・余白・タイポを抽出して一元化。
+   このファイル以外で生の hex 値や px を使わない。
+
+   命名規則:
+     --color-{role}       色（意味で命名）
+     --gradient-{role}    グラデーション
+     --space-{level}      余白（1=最小, 8=最大）
+     --radius-{size}      角丸
+     --font-size-{label}  フォントサイズ
+     --shadow-{label}     影
+     --transition-{label} 遷移時間
+   ========================================================================= */
+:root {
+  /* ----- 色 ----- */
+  --color-text:           #333;
+  --color-text-muted:     #666;
+  --color-text-subtle:    #94a3b8;
+  --color-text-soft:      #555;
+  --color-text-inverse:   #fff;
+
+  --color-primary:        #667eea;
+  --color-primary-dark:   #764ba2;
+
+  /* ----- ページ別アクセント色（本番の色を維持） ----- */
+  /* talent-support (旧 cleanService) — オレンジ */
+  --color-accent-orange:        #d4530f;
+  --color-accent-orange-light:  #f07838;
+  --color-accent-orange-bg:     #fff3ec;
+  --color-accent-orange-border: #f5c3a8;
+  /* cleaning (旧 workerSupport) — ブルー */
+  --color-accent-blue:    #2c5282;
+  --color-accent-blue-bg: #eaf2fa;
+  /* restaurant — 緑 */
+  --color-accent-green:   #2ecc71;
+  --color-accent-green-2: #27ae60;
+  /* support manager の名前色 */
+  --color-accent-red:     #c0392b;
+
+  --color-bg:             #fff;
+  --color-bg-soft:        #f8f9fa;
+  --color-bg-footer:      #1e293b;
+  --color-bg-footer-text: #cbd5e1;
+
+  --color-border:         #f0f0f0;
+  --color-border-soft:    #eee;
+  --color-border-strong:  #e0e0e0;
+  --color-bg-card-muted:  #dcdcdc;  /* restaurant feature cards (旧 gainsboro) */
+
+  --color-glass-light:    rgba(255, 255, 255, 0.95);   /* ヘッダー背景 backdrop-filter */
+  --color-overlay:        rgba(0, 0, 0, 0.5);          /* モバイルメニュー overlay */
+  --color-overlay-soft:   rgba(0, 0, 0, 0.4);          /* hero 上の暗幕 */
+  --color-overlay-deep:   rgba(0, 0, 0, 0.6);          /* hero 上の濃い暗幕 */
+
+  --color-primary-alpha-2: rgba(102, 126, 234, 0.20);  /* social-icon 背景 */
+  --color-primary-alpha-3: rgba(102, 126, 234, 0.30);  /* shadow primary 系 */
+  --color-primary-alpha-4: rgba(102, 126, 234, 0.40);  /* hover shadow */
+  --color-primary-alpha-5: rgba(102, 126, 234, 0.50);  /* shadow primary strong */
+  --color-primary-alpha-6: rgba(102, 126, 234, 0.60);  /* scroll-top hover */
+
+  --gradient-primary:        linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --gradient-primary-tinted: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+  --gradient-primary-tinted-5: linear-gradient(135deg, #667eea05 0%, #764ba205 100%);
+
+  /* ----- 余白（8px ベースのスケール） ----- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 20px;
+  --space-5: 30px;
+  --space-6: 40px;
+  --space-7: 60px;
+  --space-8: 80px;
+
+  /* ----- 角丸 ----- */
+  --radius-xs:     5px;
+  --radius-sm:     8px;
+  --radius-md:    12px;
+  --radius-lg:    15px;
+  --radius-xl:    20px;
+  --radius-pill: 100px;
+  --radius-circle: 50%;
+
+  /* ----- タイポグラフィ ----- */
+  --font-family-base: 'Roboto', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+
+  --font-size-xs:    12px;
+  --font-size-sm:    14px;
+  --font-size-base:  16px;
+  --font-size-md:    18px;
+  --font-size-lg:    20px;
+  --font-size-xl:    24px;
+  --font-size-2xl:   32px;
+  --font-size-3xl:   42px;
+  --font-size-4xl:   56px;
+
+  --line-height-tight: 1.4;
+  --line-height-base:  1.6;
+  --line-height-loose: 1.8;
+  --line-height-relax: 2;
+
+  --letter-spacing-wide: 2px;
+
+  /* ----- 影 ----- */
+  --shadow-xs:      0 2px 10px rgba(0, 0, 0, 0.05);
+  --shadow-sm:      0 5px 20px rgba(0, 0, 0, 0.08);
+  --shadow-md:      0 10px 30px rgba(0, 0, 0, 0.10);
+  --shadow-lg:      0 20px 50px rgba(0, 0, 0, 0.15);
+  --shadow-primary: 0 10px 30px rgba(102, 126, 234, 0.30);
+  --shadow-primary-strong: 0 15px 40px rgba(102, 126, 234, 0.50);
+
+  /* ----- レイアウト ----- */
+  --header-height:     80px;
+  --header-height-sm:  64px;
+  --container-max:     1200px;
+
+  /* ----- 遷移 ----- */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.8s ease;
+
+  /* ----- z-index ----- */
+  --z-base:     0;
+  --z-content:  1;
+  --z-header:   1000;
+  --z-overlay:  999;
+  --z-modal:    1001;
+}
+
+/* ----- ブレークポイント（コメントとして定数記録）-----
+   --bp-mobile: 768px   (主要)
+   --bp-tablet: 1024px  (補助)
+   メディアクエリでは値を直接書く（CSS variables は @media で使えないため）。
+   この値を「唯一の真」として運用する。
+*/

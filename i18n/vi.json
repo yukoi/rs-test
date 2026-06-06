@@ -1,0 +1,282 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "about": "Về chúng tôi",
+    "service": "Dịch vụ",
+    "contact": "Liên hệ"
+  },
+  "home": {
+    "hero": [
+      {
+        "title": "Nâng tầm giá trị không gian của bạn",
+        "subtitle": "Sạch chuẩn mực",
+        "subtitle1": "Nâng tầm không gian sống & lưu trú"
+      },
+      {
+        "title": "Dịch vụ vệ sinh đáng tin cậy, cẩn thận và liên tục",
+        "subtitle": "Đáng tin cậy trong từng ca làm việc",
+        "subtitle1": "Cẩn thận trong từng chi tiết – liên tục duy trì chất lượng mỗi ngày"
+      },
+      {
+        "title": "Đối tác tin cậy trong vệ sinh khách sạn & tòa nhà",
+        "subtitle": "Vệ sinh chuyên nghiệp, đáng tin cậy",
+        "subtitle1": "Duy trì không gian sạch đẹp và giá trị bền vững"
+      },
+      {
+        "title": "Chất lượng làm sạch đạt tiêu chuẩn Nhật Bản với mức giá ổn định",
+        "subtitle": "Chất lượng làm sạch đạt tiêu chuẩn Nhật Bản",
+        "subtitle1": "Quy trình nghiêm ngặt và đồng bộ. Mức giá minh bạch, ổn định"
+      }
+    ],
+    "cta": "Liên hệ với chúng tôi",
+    "aboutTitle": "VỀ CHÚNG TÔI",
+    "aboutP1": "Royal sky 合同会社 là doanh nghiệp hoạt động tại Nhật Bản, chuyên cung cấp dịch vụ vệ sinh khách sạn, nhà nghỉ, tòa nhà, cùng dịch vụ vệ sinh nhà hàng và hỗ trợ vận hành cơ sở.",
+    "aboutP2": "Chúng tôi lấy triết lý “Sạch sẽ là nền tảng của niềm tin”, với quy trình làm việc cẩn thận, nhân sự ổn định và hệ thống quản lý minh bạch.",
+    "aboutP3": "Với kinh nghiệm thực tế tại nhiều loại hình cơ sở, chúng tôi cung cấp giải pháp vệ sinh và nhân sự linh hoạt, phù hợp với mô hình vận hành của từng khách hàng.",
+    "aboutP4": "Đồng thời, Royal Sky hỗ trợ nguồn nhân lực theo diện kỹ năng đặc định, góp phần giải quyết bài toán thiếu hụt nhân sự cho doanh nghiệp.",
+    "aboutP5": "Chúng tôi hướng tới trở thành đối tác lâu dài, không ngừng nâng cao chất lượng dịch vụ và giá trị mang lại cho khách hàng.",
+    "memberTitle": "THÀNH VIÊN CỐT LÕI",
+    "serviceTitle": "DỊCH VỤ",
+    "service1Title": "Dịch vụ vệ sinh khách sạn chuyên nghiệp – Chuẩn mực, ổn định, đáng tin cậy",
+    "service1Text": "Chúng tôi cung cấp dịch vụ vệ sinh khách sạn toàn diện, đáp ứng các tiêu chuẩn khắt khe về sạch sẽ – an toàn – đồng bộ chất lượng trong ngành lưu trú. Đội ngũ nhân sự được đào tạo bài bản, làm việc theo quy trình rõ ràng, đảm bảo từng phòng, từng khu vực chung luôn sạch đẹp và sẵn sàng phục vụ khách",
+    "service2Title": "Dịch vụ vệ sinh tòa nhà chuyên nghiệp – Sạch sẽ bền vững, vận hành hiệu quả",
+    "service2Text": "Chúng tôi cung cấp dịch vụ vệ sinh tòa nhà toàn diện, đáp ứng yêu cầu cao về vệ sinh, an toàn và hình ảnh chuyên nghiệp cho các tòa nhà văn phòng, thương mại và khu phức hợp. Mỗi quy trình làm sạch đều được xây dựng chi tiết, phù hợp với đặc thù vận hành của từng công trình",
+    "serviceBtn": "Xem chi tiết",
+    "footerTitle1": "Địa chỉ chính",
+    "footerTitle2": "Văn phòng công ty"
+  },
+  "about": {
+    "pageTitle": "Về chúng tôi",
+    "subtitle": "Giới thiệu về Royal Sky 合同会社",
+    "mission": {
+      "title": "Sứ mệnh",
+      "content": "Chúng tôi cung cấp dịch vụ chất lượng cao nhất cho khách hàng và đóng góp vào việc tạo ra môi trường sạch sẽ và thoải mái."
+    },
+    "vision": {
+      "title": "Tầm nhìn",
+      "content": "Trở thành công ty dịch vụ vệ sinh và nhân sự hàng đầu Châu Á, đạt được tăng trưởng bền vững."
+    },
+    "values": {
+      "title": "Giá trị cốt lõi",
+      "items": [
+        {
+          "title": "Chất lượng là ưu tiên",
+          "desc": "Chúng tôi theo đuổi chất lượng cao nhất trong mọi dịch vụ."
+        },
+        {
+          "title": "Sự hài lòng của khách hàng",
+          "desc": "Hiểu sâu nhu cầu của khách hàng và cung cấp giá trị vượt mong đợi."
+        },
+        {
+          "title": "Đào tạo nhân tài",
+          "desc": "Hỗ trợ sự phát triển của nhân viên và đào tạo các chuyên gia."
+        },
+        {
+          "title": "Đóng góp xã hội",
+          "desc": "Đóng góp vào sự phát triển của cộng đồng và tạo ra tương lai bền vững."
+        }
+      ]
+    },
+    "history": {
+      "title": "Lịch sử công ty",
+      "timeline": [
+        {
+          "year": "2021／01",
+          "event": "Thành lập công ty Royal Sky"
+        },
+        {
+          "year": "2021／03",
+          "event": "Làm việc tại quán ăn ở Việt Nam"
+        },
+        {
+          "year": "2023／11",
+          "event": "Làm việc tại khách sạn ở Nhật Bản"
+        },
+        {
+          "year": "2024／06",
+          "event": "Mở văn phòng mới ở OSAKA"
+        }
+      ]
+    },
+    "companyInfo": {
+      "title": "Thông tin công ty",
+      "name": "Tên công ty",
+      "nameValue": "Công ty TNHH Royal Sky",
+      "established": "Ngày thành lập",
+      "establishedValue": "Tháng 1 năm 2021",
+      "capital": "Vốn điều lệ",
+      "capitalValue": "5 triệu Yên",
+      "ceo": "Giám đốc",
+      "ceoValue": "Nguyen Xuan Khanh",
+      "ceoValueJa": "グエン・スアン・カイン",
+      "employees": "Số nhân viên",
+      "employeesValue": "200 người",
+      "business": "Lĩnh vực kinh doanh",
+      "businessValue": "Chúng tôi cung cấp dịch vụ hỗ trợ toàn diện, từ tuyển dụng và phát triển đến hỗ trợ tại chỗ, tập trung vào lĩnh vực khách sạn, nhà nghỉ tư nhân và vệ sinh tòa nhà",
+      "businessValue1": "Hỗ trợ tuyển dụng",
+      "businessValue2": "Phát triển, đào tạo và giáo dục nguồn nhân lực",
+      "businessValue3": "Hỗ trợ tìm kiếm nhân sự phù hợp",
+      "businessValue4": "Hỗ trợ tại chỗ",
+      "address": "Địa chỉ trụ sở",
+      "addressValue": "〒650：0012 兵庫県神戸市中央区北長狭通3-31-87"
+    }
+  },
+  "services": {
+    "cleanService": {
+      "title": "Dịch vụ vệ sinh",
+      "desc": "Ổn định vận hành – giải quyết triệt để tình trạng thiếu nhân sự tại cơ sở vệ sinh.",
+      "heroTitle": "Dịch vụ vệ sinh",
+      "heroSub": "Ổn định vận hành – giải quyết triệt để tình trạng thiếu nhân sự tại cơ sở vệ sinh.",
+      "painTitle": "Bạn có đang gặp phải những vấn đề này không?",
+      "painItems": [
+        "Thiếu nhân viên\nvệ sinh",
+        "Vào mùa cao điểm\nkhông kịp xử lý",
+        "Chất lượng vệ sinh\nkhông đồng đều",
+        "Người phụ trách\nhiện trường bị quá tải",
+        "Không thể đáp ứng\ncác yêu cầu gấp"
+      ],
+      "painCTA": "Dịch vụ vệ sinh của chúng tôi sẽ giải quyết những vấn đề đó.",
+      "servicesTitle": "Nội dung dịch vụ",
+      "serviceItems": [
+        {
+          "title": "Vệ sinh phòng khách",
+          "desc": "Dọn phòng, trải ga, bổ sung tiện nghi tại khách sạn, nhà trọ."
+        },
+        {
+          "title": "Vệ sinh cho thuê ngắn hạn",
+          "desc": "Dọn dẹp sau khi khách trả phòng đến khi chuẩn bị đón khách mới."
+        },
+        {
+          "title": "Vệ sinh tòa nhà",
+          "desc": "Vệ sinh khu vực chung tại tòa nhà văn phòng, khu thương mại."
+        },
+        {
+          "title": "Vệ sinh định kỳ",
+          "desc": "Cung cấp dịch vụ vệ sinh định kỳ phù hợp với từng cơ sở."
+        },
+        {
+          "title": "Vệ sinh đặc biệt",
+          "desc": "Vệ sinh chuyên sâu cho các hạng mục không thể xử lý thường ngày."
+        }
+      ],
+      "servicesNote": "※Chúng tôi linh hoạt xử lý các loại vệ sinh khác. Vui lòng liên hệ để được tư vấn.",
+      "features": {
+        "feature1": "Hỗ trợ sinh hoạt hằng ngày cho người cao tuổi",
+        "feature2": "Hỗ trợ vệ sinh cá nhân, thay đồ, dọn phòng",
+        "feature3": "Phối hợp cùng điều dưỡng, nhân viên y tế",
+        "feature4": "Tuân thủ quy trình an toàn và chăm sóc nhân văn"
+      }
+    },
+    "workerSupport": {
+      "title": "Hỗ trợ nhân lực kỹ năng đặc định",
+      "title2": "Hỗ trợ nhân lực kỹ năng đặc định",
+      "title3": "",
+      "title4": "",
+      "desc": "Dịch vụ hỗ trợ kỹ năng đặc định chuyên biệt cho ngành lưu trú và vệ sinh",
+      "desc1": "Dịch vụ hỗ trợ kỹ năng đặc định chuyên biệt cho ngành lưu trú và vệ sinh",
+      "desc2": "",
+      "sectionTitle": "Bạn có đang gặp phải những khó khăn này không?",
+      "sectionNote": "Chỉ tuyển dụng thôi không giải quyết được tình trạng thiếu hụt lao động. Điều quan trọng là ",
+      "sectionNoteHighlight": "xây dựng môi trường làm việc bền vững tại chỗ",
+      "sectionNoteEnd": ".",
+      "servicesTitle": "Dịch vụ hỗ trợ",
+      "servicesNote": "※Dịch vụ giới thiệu nhân sự hiện đang trong quá trình xây dựng hệ thống. Chúng tôi sẽ phối hợp với đối tác và đề xuất phương thức tiếp nhận phù hợp nhất cho quý công ty.",
+      "serviceItems": [
+        {
+          "title": "Nghiệp vụ hỗ trợ đăng ký",
+          "desc": "Hướng dẫn trước nhập cảnh, định hướng cuộc sống, phỏng vấn định kỳ, hỗ trợ tư vấn"
+        },
+        {
+          "title": "Hỗ trợ thủ tục lưu trú",
+          "desc": "Kiểm tra hồ sơ cần thiết, chuẩn bị đơn xin, quản lý thời hạn gia hạn"
+        },
+        {
+          "title": "Hỗ trợ cuộc sống",
+          "desc": "Hỗ trợ nhà ở, ngân hàng, thủ tục hành chính, đăng ký điện thoại, v.v."
+        },
+        {
+          "title": "Hỗ trợ doanh nghiệp",
+          "desc": "Xây dựng hệ thống tiếp nhận, phối hợp xử lý, hỗ trợ xử lý sự cố ban đầu"
+        },
+        {
+          "title": "Giới thiệu nhân sự",
+          "desc": "Đề xuất ứng viên phù hợp theo nhu cầu của quý công ty"
+        }
+      ],
+      "features": {
+        "feature1": "Đăng tuyển mà vẫn không thu hút được ứng viên",
+        "feature2": "Chỉ có sinh viên du học làm thêm thì ca làm không ổn định",
+        "feature3": "Khó đảm bảo nhân lực vào mùa cao điểm, ngày nghỉ lễ",
+        "feature4": "Tuyển xong nhưng nhân viên nghỉ việc trong thời gian ngắn",
+        "feature5": "Lo lắng về thủ tục tuyển người nước ngoài và tư cách lưu trú",
+        "feature6": "Lo ngại về giao tiếp bằng tiếng Nhật",
+        "feature7": "Tổ chức hỗ trợ hiện tại phản hồi chậm, phối hợp với thực tế yếu"
+      },
+      "supportManager": {
+        "sectionTitle": "Giới thiệu người phụ trách hỗ trợ",
+        "name": "Lê Nguyên Nhật Minh",
+        "role": "Người phụ trách hỗ trợ kỹ năng đặc định",
+        "desc": [
+          "Sinh sống tại Nhật Bản hơn 8 năm.",
+          "Có hơn 3 năm kinh nghiệm thực tế trong lĩnh vực kỹ năng đặc định.",
+          "Đã liên tục làm việc tại các doanh nghiệp Nhật Bản, đảm nhiệm tiếp nhận, hỗ trợ hội nhập và xử lý các tình huống thực tế cho nhân viên nước ngoài.",
+          "Ngoài ra, có hơn 4 năm kinh nghiệm quản lý và hỗ trợ nhân viên nước ngoài, với thế mạnh là khả năng ứng biến linh hoạt theo thực tế vận hành.",
+          "Chúng tôi đặc biệt chú trọng xây dựng hệ thống hỗ trợ đáng tin cậy để các doanh nghiệp có thể yên tâm giao phó."
+        ]
+      },
+      "heroBadge": "Lưu trú・Vệ sinh Kỹ năng đặc định"
+    },
+    "restaurantSupport": {
+      "title": "Nhà hàng",
+      "desc": "Hương vị Bánh mì - Trà sữa và Cà phê nhà Bami Tea",
+      "features": {
+        "feature1": "Bánh mì thơm nóng",
+        "feature2": "Trà sữa ngọt ngào",
+        "feature3": "Cà phê đậm vị",
+        "feature4": "Hương vị thân quen / không gian thư giãn"
+      }
+    }
+  },
+  "common": {
+    "readMore": "Xem thêm",
+    "contactUs": "Liên hệ với chúng tôi",
+    "backToTop": "Về đầu trang",
+    "contactSubtitle": "Hãy liên hệ với chúng tôi"
+  },
+  "coreMember": {
+    "title": "THÀNH VIÊN CỐT LÕI",
+    "members": [
+      {
+        "name": "NGUYEN XUAN KHANH",
+        "position": "Giám đốc điều hành"
+      },
+      {
+        "name": "PHAN HOANG SON",
+        "position": "Phó giám đốc"
+      }
+    ]
+  },
+  "footerTitle1": "Địa chỉ chính",
+  "footerTitle2": "Văn phòng công ty",
+  "contact": {
+    "heroTitle": "Liên hệ",
+    "heroSubtitle": "Hãy liên hệ với chúng tôi",
+    "infoTitle": "Thông tin liên hệ",
+    "address": "Địa chỉ",
+    "phone": "Số điện thoại",
+    "email": "Email",
+    "hours": "Giờ làm việc",
+    "hoursValue": "Thứ Hai - Thứ Sáu: 9:00 - 18:00",
+    "mapTitle": "Bản đồ",
+    "addressMain1": "〒650：0012",
+    "addressMain2": "兵庫県神戸市中央区北長狭通3-31-87",
+    "addressBranch1": "〒542：0083",
+    "addressBranch2": "大阪府大阪市中央区東心斎橋1-9-6-シティーコーポ心斎橋602号室"
+  },
+  "pages": {
+    "home": {
+      "metaTitle": "品質マネジメント",
+      "metaDesc": "ホテル客室の清掃または専門の清掃スタッフ"
+    }
+  }
+}

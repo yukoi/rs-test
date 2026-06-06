@@ -1,0 +1,95 @@
+/* =========================================================================
+   Base styles — reset + body + 共通アニメーション
+   tokens.css のトークン優先。ただし以下は raw 値 OK:
+     - keyframes 内の transform 距離（30px 等）
+     - underline / border の細かい数値（2px / 4px 等）
+     - メディアクエリの breakpoint 数値（CSS variables は @media で使えないため）
+   生の hex 色やグラデーションは絶対に書かない（必ず tokens.css 経由）。
+   ========================================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family-base);
+  color: var(--color-text);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ----- 共通アニメーション ----- */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-28px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* ----- ユーティリティ ----- */
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+.animate {
+  animation: fadeInUp var(--transition-slow) forwards;
+}
+
+/* ----- 共通セクションタイトル ----- */
+.section-title {
+  text-align: center;
+  font-size: var(--font-size-3xl);
+  margin-bottom: var(--space-7);
+  color: var(--color-primary);
+  position: relative;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all var(--transition-slow);
+}
+
+.section-title.animate {
+  opacity: 1;
+  transform: translateY(0);
+  animation: none;  /* fadeInUp との二重発火を抑制 */
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: var(--gradient-primary);
+  margin: var(--space-4) auto;
+  border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+  .section-title { font-size: var(--font-size-2xl); }
+}
